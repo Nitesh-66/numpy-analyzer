@@ -181,12 +181,3 @@ python numpy_analyzer.py
 ---
 
 
-
-
-
-* **Hindi README**
-* **College practical format**
-* **Bug-free improved version of code**
-* **PDF project report**
-
-Just tell me 😊
